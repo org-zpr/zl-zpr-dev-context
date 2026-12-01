@@ -786,8 +786,9 @@ zl-zpr-dev-tools and zl-zpr-dev-context). It is the newest file in
 (`<workspace>/zl-zpr-dev-context` unless `--context` says otherwise; not the
 current directory) contains it; otherwise pass `--context <worktree>` or
 `--manifest <worktree>/build-sets/2026-12-01.yaml`. Either way, run a
-Zode-aware `zpr-dev` (dev-context `02e6893` or later): an older one's netns
-drift guard rejects the Zode scripts it does not list. The earlier
+Zode-aware `zpr-dev`, such as the one the run used (dev-context `02e6893`;
+any from `6db4e34` on lists every script this core carries): an older one's
+netns drift guard rejects the Zode scripts it does not list. The earlier
 `build-sets/2026-11-24.yaml` (zl-zipline#237's release merge set S1, pinning
 that set's PR heads) and `build-sets/2026-11-19T2133.yaml` (zl-zipline#264's
 merge set) were green the same way.
